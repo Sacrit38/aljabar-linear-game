@@ -16,9 +16,9 @@ material = SubResource("StandardMaterial3D_tlwt5")
 
 [node name="CharacterBody3D" parent="." unique_id=1950263551 node_paths=PackedStringArray("origin") instance=ExtResource("1_f3sb7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 30)
+origin = NodePath("../Globe")
 cruise_speed = 5.0
 turn_rate = 0.5
-origin = NodePath("../Globe")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1392622775]
 transform = Transform3D(1, 0, 0, 0, 0.49390385, 0.8695165, 0, -0.8695165, 0.49390385, 0, 11.587857, 0)
